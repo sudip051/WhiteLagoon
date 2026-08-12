@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="WhiteLagoon.Application/WhiteLagoon.Application.csproj" Id="42aea620-9c8d-4e87-924d-d6ba947eebf3" />
+  <Project Path="WhiteLagoon.Domain/WhiteLagoon.Domain.csproj" Id="7ae83ca3-a824-44d0-80cc-177ee31cc30a" />
+  <Project Path="WhiteLagoon.Infrastructure/WhiteLagoon.Infrastructure.csproj" Id="0a87aa93-1307-4799-b23b-933300b768fe" />
+  <Project Path="WhiteLagoon.Web/WhiteLagoon.Web.csproj" />
+</Solution>
