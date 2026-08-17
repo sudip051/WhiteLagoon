@@ -1,5 +1,11 @@
-﻿@{
+﻿@model List<WhiteLagoon.Domain.Entities.Villa>
+@{
     ViewData["Title"] = "Home Page";
+}
+
+@foreach (var item in Model)
+{
+    <p>@item.Name</p>
 }
 
 <div class="text-center">
