@@ -35,6 +35,7 @@ namespace WhiteLagoon.Web.Controllers
             {
                 _db.Villas.Add(obj);
                 _db.SaveChanges();
+                TempData["success"] = "The villa is created.";
                 return RedirectToAction("Index");
             }
             return View();
@@ -58,6 +59,7 @@ namespace WhiteLagoon.Web.Controllers
 
                 _db.Villas.Update(obj);
                 _db.SaveChanges();
+                TempData["success"] = "Villa data is updated";
                 return RedirectToAction("Index");
             }
             return View();
@@ -82,6 +84,7 @@ namespace WhiteLagoon.Web.Controllers
 
                 _db.Villas.Remove(objFromDb);
                 _db.SaveChanges();
+                TempData["success"] = $"The villa {objFromDb.Name} is deleted successfully.";
                 return RedirectToAction("Index");
             }
             return View();
